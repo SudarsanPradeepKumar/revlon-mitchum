@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-video",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-05-20T20:42:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mitchum.com/",
+    "originPage": "homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "purpose": "brand-hero",
+    "imagePattern": "video"
+  },
+  "contentPattern": {
+    "structure": "video embed (YouTube autoplay loop)",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "homepage hero with video background",
+      "brand landing pages with video",
+      "campaign pages with video banner"
+    ],
+    "notSuitableFor": [
+      "pages needing static image hero",
+      "text-heavy hero sections",
+      "hero sections with multiple CTAs"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-20T20:42:00.000Z"
+  }
+}

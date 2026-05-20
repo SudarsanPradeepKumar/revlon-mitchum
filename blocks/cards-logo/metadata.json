@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-logo",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-05-20T20:42:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mitchum.com/",
+    "originPage": "homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "retailer-logos",
+    "imagePattern": "logo"
+  },
+  "contentPattern": {
+    "structure": "10 cards with retailer logo image + external link",
+    "buttonCount": 0,
+    "imageCount": 10
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "store locator sections with retailer logos",
+      "partner logo grids",
+      "brand/client logo showcases"
+    ],
+    "notSuitableFor": [
+      "product cards with detailed text",
+      "cards requiring body text content",
+      "image galleries with captions"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-20T20:42:00.000Z"
+  }
+}

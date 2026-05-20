@@ -1,0 +1,36 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "path": "/index",
+      "urls": [
+        "https://www.mitchum.com/",
+        "https://www.mitchum.com.au/",
+        "https://www.mitchum.co.uk/",
+        "https://www.mitchum.co.za/"
+      ],
+      "blocks": [
+        {
+          "name": "hero-video",
+          "selector": ".shopify-section.index-section--hero",
+          "parse": true
+        },
+        {
+          "name": "columns-promo",
+          "selector": "[id*='promo_grid']",
+          "parse": true
+        },
+        {
+          "name": "cards-product",
+          "selector": "[id*='featured_collection']",
+          "parse": true
+        },
+        {
+          "name": "cards-logo",
+          "selector": "[id*='logo_list']",
+          "parse": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+:root {
+  --heading-font-family: "futura-pt", arial, sans-serif;
+  --body-font-family: "futura-pt", arial, sans-serif;
+  --background-color: #fff;
+  --text-color: #000;
+  --link-color: #007a61;
+  --link-hover-color: #005a47;
+  --brand-color: #007a61;
+  --brand-dark: #004236;
+  --section-padding: 40px;
+  --content-max-width: 1500px;
+  --nav-height: 100px;
+  --heading-size-xxl: 30px;
+  --heading-size-xl: 25px;
+  --heading-size-l: 22px;
+  --heading-size-m: 18px;
+  --heading-size-s: 16px;
+  --heading-size-xs: 14px;
+  --button-bg: #007a61;
+  --button-color: #fff;
+  --button-padding: 11px 20px;
+  --button-border-radius: 50px;
+  --button-font-size: 13px;
+  --button-font-weight: 700;
+  --button-letter-spacing: 1px;
+  --button-text-transform: uppercase;
+}

@@ -1,0 +1,383 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "representativePages": [
+        "https://www.mitchum.co.uk/"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/",
+        "https://www.mitchum.co.uk/pages/faqs",
+        "https://www.mitchum.co.za/pages/faqs",
+        "https://www.mitchum.com.au/",
+        "https://www.mitchum.com.au/pages/faqs",
+        "https://www.mitchum.com/",
+        "https://www.mitchum.com/pages/faqs"
+      ],
+      "description": "Homepage with hero section, featured collections grid, and FAQ accordion"
+    },
+    {
+      "name": "blog-article",
+      "representativePages": [
+        "https://www.mitchum.co.uk/blogs/news",
+        "https://www.mitchum.co.uk/blogs/sa-news/dare-to-sweat-confidence-under-pressure",
+        "https://www.mitchum.co.uk/collections/ultra-hd-collection"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/blogs/news",
+        "https://www.mitchum.co.uk/blogs/sa-news",
+        "https://www.mitchum.co.uk/blogs/sa-news/dare-to-sweat-confidence-under-pressure",
+        "https://www.mitchum.co.uk/blogs/sa-news/from-training-to-match-day-staying-fresh-for-longer",
+        "https://www.mitchum.co.uk/blogs/sa-news/game-day-essentials-what-every-athlete-needs",
+        "https://www.mitchum.co.uk/blogs/sa-news/mitchum-takes-on-broscape",
+        "https://www.mitchum.co.uk/blogs/sa-news/real-moments-when-you-had-to-dare-to-sweat",
+        "https://www.mitchum.co.uk/blogs/sa-news/why-long-lasting-protection-matters",
+        "https://www.mitchum.co.uk/collections/ultra-hd-collection",
+        "https://www.mitchum.co.uk/pages/animal-testing",
+        "https://www.mitchum.co.uk/pages/community",
+        "https://www.mitchum.co.uk/pages/contact",
+        "https://www.mitchum.co.uk/pages/exercise-privacy-rights",
+        "https://www.mitchum.co.uk/pages/web-accessibility",
+        "https://www.mitchum.co.za/blogs/news",
+        "https://www.mitchum.co.za/blogs/sa-news",
+        "https://www.mitchum.co.za/blogs/sa-news/dare-to-sweat-confidence-under-pressure",
+        "https://www.mitchum.co.za/blogs/sa-news/from-training-to-match-day-staying-fresh-for-longer",
+        "https://www.mitchum.co.za/blogs/sa-news/game-day-essentials-what-every-athlete-needs",
+        "https://www.mitchum.co.za/blogs/sa-news/mitchum-takes-on-broscape",
+        "https://www.mitchum.co.za/blogs/sa-news/real-moments-when-you-had-to-dare-to-sweat",
+        "https://www.mitchum.co.za/blogs/sa-news/why-long-lasting-protection-matters",
+        "https://www.mitchum.co.za/collections/ultra-hd-collection",
+        "https://www.mitchum.co.za/pages/animal-testing",
+        "https://www.mitchum.co.za/pages/contact",
+        "https://www.mitchum.co.za/pages/exercise-privacy-rights",
+        "https://www.mitchum.co.za/pages/web-accessibility",
+        "https://www.mitchum.com.au/blogs/news",
+        "https://www.mitchum.com.au/blogs/sa-news",
+        "https://www.mitchum.com.au/blogs/sa-news/dare-to-sweat-confidence-under-pressure",
+        "https://www.mitchum.com.au/blogs/sa-news/from-training-to-match-day-staying-fresh-for-longer",
+        "https://www.mitchum.com.au/blogs/sa-news/game-day-essentials-what-every-athlete-needs",
+        "https://www.mitchum.com.au/blogs/sa-news/mitchum-takes-on-broscape",
+        "https://www.mitchum.com.au/blogs/sa-news/real-moments-when-you-had-to-dare-to-sweat",
+        "https://www.mitchum.com.au/blogs/sa-news/why-long-lasting-protection-matters",
+        "https://www.mitchum.com.au/collections/ultra-hd-collection",
+        "https://www.mitchum.com.au/pages/animal-testing",
+        "https://www.mitchum.com.au/pages/community",
+        "https://www.mitchum.com.au/pages/contact",
+        "https://www.mitchum.com.au/pages/exercise-privacy-rights",
+        "https://www.mitchum.com.au/pages/web-accessibility",
+        "https://www.mitchum.com/blogs/news",
+        "https://www.mitchum.com/blogs/sa-news",
+        "https://www.mitchum.com/blogs/sa-news/dare-to-sweat-confidence-under-pressure",
+        "https://www.mitchum.com/blogs/sa-news/from-training-to-match-day-staying-fresh-for-longer",
+        "https://www.mitchum.com/blogs/sa-news/game-day-essentials-what-every-athlete-needs",
+        "https://www.mitchum.com/blogs/sa-news/mitchum-takes-on-broscape",
+        "https://www.mitchum.com/blogs/sa-news/real-moments-when-you-had-to-dare-to-sweat",
+        "https://www.mitchum.com/blogs/sa-news/why-long-lasting-protection-matters",
+        "https://www.mitchum.com/collections/ultra-hd-collection",
+        "https://www.mitchum.com/pages/animal-testing",
+        "https://www.mitchum.com/pages/community",
+        "https://www.mitchum.com/pages/contact",
+        "https://www.mitchum.com/pages/exercise-privacy-rights",
+        "https://www.mitchum.com/pages/web-accessibility"
+      ],
+      "description": "Blog listing and article pages with featured image, content body, and related articles"
+    },
+    {
+      "name": "collection-grid",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/48h-protection",
+        "https://www.mitchum.co.uk/collections/everyday-protection-48h-men",
+        "https://www.mitchum.co.uk/collections/gel"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/48h-protection",
+        "https://www.mitchum.co.uk/collections/all-products",
+        "https://www.mitchum.co.uk/collections/everyday-protection-48h-men",
+        "https://www.mitchum.co.uk/collections/everyday-protection-48h-women",
+        "https://www.mitchum.co.uk/collections/gel",
+        "https://www.mitchum.co.uk/collections/gel-men",
+        "https://www.mitchum.co.uk/collections/gel-women",
+        "https://www.mitchum.co.uk/collections/men",
+        "https://www.mitchum.co.uk/collections/natural-power",
+        "https://www.mitchum.co.uk/collections/natural-power-men",
+        "https://www.mitchum.co.uk/collections/natural-power-women",
+        "https://www.mitchum.co.uk/collections/naturals-range-24h-men",
+        "https://www.mitchum.co.uk/collections/naturals-range-24h-women",
+        "https://www.mitchum.co.uk/collections/roll-on-men",
+        "https://www.mitchum.co.uk/collections/roll-on-women",
+        "https://www.mitchum.co.uk/collections/soft-solid",
+        "https://www.mitchum.co.uk/collections/solid",
+        "https://www.mitchum.co.uk/collections/solid-men",
+        "https://www.mitchum.co.uk/collections/solid-women",
+        "https://www.mitchum.co.uk/collections/women",
+        "https://www.mitchum.co.za/collections/aerosol",
+        "https://www.mitchum.co.za/collections/all-products",
+        "https://www.mitchum.co.za/collections/everyday-protection-48h-men",
+        "https://www.mitchum.co.za/collections/everyday-protection-48h-women",
+        "https://www.mitchum.co.za/collections/gel",
+        "https://www.mitchum.co.za/collections/gel-men",
+        "https://www.mitchum.co.za/collections/gel-women",
+        "https://www.mitchum.co.za/collections/men",
+        "https://www.mitchum.co.za/collections/natural-power",
+        "https://www.mitchum.co.za/collections/natural-power-men",
+        "https://www.mitchum.co.za/collections/natural-power-women",
+        "https://www.mitchum.co.za/collections/naturals-range-24h-men",
+        "https://www.mitchum.co.za/collections/naturals-range-24h-women",
+        "https://www.mitchum.co.za/collections/roll-on-men",
+        "https://www.mitchum.co.za/collections/roll-on-women",
+        "https://www.mitchum.co.za/collections/soft-solid",
+        "https://www.mitchum.co.za/collections/solid",
+        "https://www.mitchum.co.za/collections/solid-men",
+        "https://www.mitchum.co.za/collections/solid-women",
+        "https://www.mitchum.co.za/collections/ultimate-protection-72h-women",
+        "https://www.mitchum.co.za/collections/women",
+        "https://www.mitchum.com.au/collections/all-products",
+        "https://www.mitchum.com.au/collections/everyday-protection-48h-men",
+        "https://www.mitchum.com.au/collections/everyday-protection-48h-women",
+        "https://www.mitchum.com.au/collections/gel-men",
+        "https://www.mitchum.com.au/collections/gel-women",
+        "https://www.mitchum.com.au/collections/men",
+        "https://www.mitchum.com.au/collections/natural-power",
+        "https://www.mitchum.com.au/collections/natural-power-men",
+        "https://www.mitchum.com.au/collections/natural-power-women",
+        "https://www.mitchum.com.au/collections/naturals-range-24h-men",
+        "https://www.mitchum.com.au/collections/naturals-range-24h-women",
+        "https://www.mitchum.com.au/collections/roll-on",
+        "https://www.mitchum.com.au/collections/roll-on-men",
+        "https://www.mitchum.com.au/collections/roll-on-women",
+        "https://www.mitchum.com.au/collections/soft-solid",
+        "https://www.mitchum.com.au/collections/solid",
+        "https://www.mitchum.com.au/collections/solid-men",
+        "https://www.mitchum.com.au/collections/solid-women",
+        "https://www.mitchum.com.au/collections/ultimate-protection-72h-women",
+        "https://www.mitchum.com.au/collections/women",
+        "https://www.mitchum.com/collections/all-products",
+        "https://www.mitchum.com/collections/everyday-protection-48h-men",
+        "https://www.mitchum.com/collections/everyday-protection-48h-women",
+        "https://www.mitchum.com/collections/gel",
+        "https://www.mitchum.com/collections/gel-men",
+        "https://www.mitchum.com/collections/gel-women",
+        "https://www.mitchum.com/collections/men",
+        "https://www.mitchum.com/collections/natural-power",
+        "https://www.mitchum.com/collections/natural-power-men",
+        "https://www.mitchum.com/collections/natural-power-women",
+        "https://www.mitchum.com/collections/naturals-range-24h-men",
+        "https://www.mitchum.com/collections/naturals-range-24h-women",
+        "https://www.mitchum.com/collections/roll-on-men",
+        "https://www.mitchum.com/collections/roll-on-women",
+        "https://www.mitchum.com/collections/soft-solid",
+        "https://www.mitchum.com/collections/solid",
+        "https://www.mitchum.com/collections/solid-men",
+        "https://www.mitchum.com/collections/solid-women",
+        "https://www.mitchum.com/collections/women"
+      ],
+      "description": "Product collection page with filter sidebar and product grid layout"
+    },
+    {
+      "name": "collection-featured",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/aerosol"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/aerosol",
+        "https://www.mitchum.co.uk/collections/clinical-efficacy",
+        "https://www.mitchum.co.za/collections/clinical-efficacy",
+        "https://www.mitchum.com.au/collections/aerosol",
+        "https://www.mitchum.com.au/collections/ultimate-protection-72h",
+        "https://www.mitchum.com/collections/aerosol",
+        "https://www.mitchum.com/collections/clinical-efficacy"
+      ],
+      "description": "Collection page with featured banner and product cards"
+    },
+    {
+      "name": "collection-bestsellers",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/best-sellers"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/best-sellers",
+        "https://www.mitchum.co.za/collections/best-sellers",
+        "https://www.mitchum.com.au/collections/best-sellers",
+        "https://www.mitchum.com/collections/best-sellers"
+      ],
+      "description": "Best sellers collection with ranked product listing"
+    },
+    {
+      "name": "collection-frontpage",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/frontpage"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/frontpage",
+        "https://www.mitchum.co.za/collections/frontpage",
+        "https://www.mitchum.com.au/collections/frontpage",
+        "https://www.mitchum.com/collections/frontpage"
+      ],
+      "description": "Featured collection landing page used as storefront"
+    },
+    {
+      "name": "collection-range",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/naturals-range-24h",
+        "https://www.mitchum.com.au/collections/clinical-efficacy"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/naturals-range-24h",
+        "https://www.mitchum.co.za/collections/48h-protection",
+        "https://www.mitchum.co.za/collections/naturals-range-24h",
+        "https://www.mitchum.com.au/collections/clinical-efficacy",
+        "https://www.mitchum.com.au/collections/naturals-range-24h",
+        "https://www.mitchum.com/collections/48h-protection",
+        "https://www.mitchum.com/collections/ultimate-protection-72h"
+      ],
+      "description": "Product range collection with category header and product cards"
+    },
+    {
+      "name": "collection-single",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/roll-on"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/roll-on"
+      ],
+      "description": "Single collection variant with expanded product details"
+    },
+    {
+      "name": "collection-hero",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/ultimate-protection-72h"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/ultimate-protection-72h",
+        "https://www.mitchum.co.za/collections/ultimate-protection-72h"
+      ],
+      "description": "Collection page with large hero banner and product grid below"
+    },
+    {
+      "name": "collection-gendered",
+      "representativePages": [
+        "https://www.mitchum.co.uk/collections/ultimate-protection-72h-men"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/collections/ultimate-protection-72h-men",
+        "https://www.mitchum.co.uk/collections/ultimate-protection-72h-women",
+        "https://www.mitchum.co.za/collections/roll-on",
+        "https://www.mitchum.co.za/collections/ultimate-protection-72h-men",
+        "https://www.mitchum.com.au/collections/gel",
+        "https://www.mitchum.com.au/collections/ultimate-protection-72h-men",
+        "https://www.mitchum.com/collections/roll-on",
+        "https://www.mitchum.com/collections/ultimate-protection-72h-men",
+        "https://www.mitchum.com/collections/ultimate-protection-72h-women"
+      ],
+      "description": "Gender-specific collection with subcategory navigation and product grid"
+    },
+    {
+      "name": "legal-page",
+      "representativePages": [
+        "https://www.mitchum.co.uk/pages/data-sharing-opt-out"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/pages/data-sharing-opt-out",
+        "https://www.mitchum.co.uk/pages/eu-cookie-policy",
+        "https://www.mitchum.co.uk/pages/terms-of-use",
+        "https://www.mitchum.co.uk/pages/terms-of-use-2",
+        "https://www.mitchum.co.za/pages/data-sharing-opt-out",
+        "https://www.mitchum.co.za/pages/eu-cookie-policy",
+        "https://www.mitchum.co.za/pages/terms-of-use",
+        "https://www.mitchum.co.za/pages/terms-of-use-2",
+        "https://www.mitchum.com.au/pages/data-sharing-opt-out",
+        "https://www.mitchum.com.au/pages/eu-cookie-policy",
+        "https://www.mitchum.com.au/pages/terms-of-use",
+        "https://www.mitchum.com.au/pages/terms-of-use-2",
+        "https://www.mitchum.com/pages/data-sharing-opt-out",
+        "https://www.mitchum.com/pages/eu-cookie-policy",
+        "https://www.mitchum.com/pages/terms-of-use",
+        "https://www.mitchum.com/pages/terms-of-use-2"
+      ],
+      "description": "Legal/policy pages with text-heavy content and heading hierarchy"
+    },
+    {
+      "name": "content-page-rich",
+      "representativePages": [
+        "https://www.mitchum.co.uk/pages/gen-m",
+        "https://www.mitchum.co.za/pages/community"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/pages/gen-m",
+        "https://www.mitchum.co.za/pages/community",
+        "https://www.mitchum.co.za/pages/gen-m",
+        "https://www.mitchum.com.au/pages/gen-m",
+        "https://www.mitchum.com/pages/gen-m"
+      ],
+      "description": "Rich content page with mixed media sections, images, and formatted text"
+    },
+    {
+      "name": "info-page-tabbed",
+      "representativePages": [
+        "https://www.mitchum.co.uk/pages/ingredients"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/pages/ingredients",
+        "https://www.mitchum.co.za/pages/ingredients",
+        "https://www.mitchum.com.au/pages/ingredients",
+        "https://www.mitchum.com/pages/ingredients"
+      ],
+      "description": "Information page with tabbed or accordion content sections"
+    },
+    {
+      "name": "store-locator",
+      "representativePages": [
+        "https://www.mitchum.co.uk/pages/where-to-buy"
+      ],
+      "urls": [
+        "https://www.mitchum.co.uk/pages/where-to-buy",
+        "https://www.mitchum.co.za/pages/where-to-buy",
+        "https://www.mitchum.com.au/pages/where-to-buy",
+        "https://www.mitchum.com/pages/where-to-buy"
+      ],
+      "description": "Where to buy page with retailer links and store locator functionality"
+    },
+    {
+      "name": "collection-variant-a",
+      "representativePages": [
+        "https://www.mitchum.com.au/collections/48h-protection"
+      ],
+      "urls": [
+        "https://www.mitchum.com.au/collections/48h-protection"
+      ],
+      "description": "Collection layout variant with distinct card arrangement"
+    },
+    {
+      "name": "collection-variant-b",
+      "representativePages": [
+        "https://www.mitchum.com/collections/naturals-range-24h"
+      ],
+      "urls": [
+        "https://www.mitchum.com/collections/naturals-range-24h"
+      ],
+      "description": "Collection layout variant with alternate grid structure"
+    },
+    {
+      "name": "product-detail",
+      "representativePages": [
+        "https://www.mitchum.com/products/mitchum-men-core-48h-gel-cream-unscented-96gr-x-2"
+      ],
+      "urls": [
+        "https://www.mitchum.com/products/mitchum-men-core-48h-gel-cream-unscented-96gr-x-2",
+        "https://www.mitchum.com/products/mitchum-men-core-48h-roll-on-unscented-100ml",
+        "https://www.mitchum.com/products/mitchum-men-natural-power-solid-stick-cedarwood-76gr",
+        "https://www.mitchum.com/products/mitchum-men-ultimate-72h-solid-stick-bold-energy-76gr",
+        "https://www.mitchum.com/products/mitchum-men-ultimate-72h-solid-stick-clean-control-76gr",
+        "https://www.mitchum.com/products/mitchum-women-core-48h-gel-cream-powder-fresh-63gr",
+        "https://www.mitchum.com/products/mitchum-women-core-48h-gel-cream-powder-fresh-96gr",
+        "https://www.mitchum.com/products/mitchum-women-core-48h-gel-cream-shower-fresh-63gr",
+        "https://www.mitchum.com/products/mitchum-women-core-48h-gel-cream-shower-fresh-96gr-x-2",
+        "https://www.mitchum.com/products/mitchum-women-core-48h-roll-on-powder-fresh-50ml-us",
+        "https://www.mitchum.com/products/mitchum-women-natural-power-solid-stick-eucalyptus-76gr",
+        "https://www.mitchum.com/products/mitchum-women-ultimate-72h-solid-stick-floral-citrus-76gr",
+        "https://www.mitchum.com/products/mitchum-women-ultimate-72h-solid-stick-pure-fresh-76gr"
+      ],
+      "description": "Product detail page with product images, description, features, and related products"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.mitchum.co.za/",
+  "path": "index",
+  "timestamp": "2026-05-20T21:00:02.966Z",
+  "title": "Mitchum Official Website - Deodorant & Anti-Perspirant",
+  "template": "homepage",
+  "blocks": [
+    "hero-video",
+    "columns-promo",
+    "columns-promo",
+    "cards-product",
+    "cards-product",
+    "cards-product",
+    "cards-product",
+    "cards-logo"
+  ]
+}

@@ -1,0 +1,47 @@
+.cards-logo > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  place-items: center center;
+}
+
+.cards-logo > ul > li {
+  background-color: var(--background-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.cards-logo .cards-logo-card-image {
+  line-height: 0;
+}
+
+.cards-logo > ul > li img {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  object-fit: contain;
+}
+
+.cards-logo .cards-logo-card-body {
+  display: none;
+}
+
+.cards-logo > ul > li a {
+  display: block;
+}
+
+@media (width >= 600px) {
+  .cards-logo > ul {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 32px;
+  }
+
+  .cards-logo > ul > li img {
+    max-width: 180px;
+  }
+}

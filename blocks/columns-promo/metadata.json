@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-promo",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-05-20T20:42:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mitchum.com/",
+    "originPage": "homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "purpose": "promotional-cta",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "2 columns with background image + eyebrow + heading + CTA each",
+    "buttonCount": 2,
+    "imageCount": 2
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "homepage promotional sections with two collections",
+      "side-by-side branded panels with CTAs",
+      "category landing pages with gendered collections"
+    ],
+    "notSuitableFor": [
+      "text-only column layouts",
+      "multi-column (3+) layouts",
+      "informational side-by-side content without images"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-20T20:42:00.000Z"
+  }
+}

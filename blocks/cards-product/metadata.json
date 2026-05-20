@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-product",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-05-20T20:42:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.mitchum.com/",
+    "originPage": "homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "purpose": "product-showcase",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "4 cards with product image + collection label + gender + product title + link",
+    "buttonCount": 0,
+    "imageCount": 4
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "featured product grids on homepage",
+      "product collection showcases",
+      "product category listing pages"
+    ],
+    "notSuitableFor": [
+      "non-product card layouts",
+      "logo-only card grids",
+      "cards without images"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-20T20:42:00.000Z"
+  }
+}
